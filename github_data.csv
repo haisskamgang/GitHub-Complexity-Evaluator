@@ -1,0 +1,12 @@
+repo_name,stars,forks,open_issues,subscribers,size,complexity
+pytorch/pytorch,99261,27531,18471,1781,1301350,2
+streamlit/streamlit,44275,4203,1314,327,928851,2
+pallets/flask,71423,16789,3,2083,11723,2
+karpathy/minGPT,16400,1800,12,350,250,1
+octocat/Hello-World,2500,1500,50,2000,1,0
+education/guide,150,40,10,25,500,0
+jordy/my-first-script,2,1,0,1,15,0
+dev-pro/simple-utils,45,12,2,5,150,0
+tiangolo/uwsgi-nginx-flask,1800,450,35,80,2500,1
+bitly/oauth2_proxy,3500,900,120,150,8500,1
+tensorflow/tensorflow,182000,89000,24000,7800,2500000,2
